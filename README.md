@@ -2,7 +2,6 @@
 
 🚀 Aspiring AI/ML Engineer  
 💻 Currently learning Python & Machine Learning  
-🎯 Goal: Study in Japan and work in AI  
 
 ## 🔧 Skills
 - Python (Primary)
